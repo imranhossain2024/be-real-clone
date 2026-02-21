@@ -1,0 +1,16 @@
+Networking has been disabled
+Starting project at C:\Projects\Tareq_Hassan\New folder\react-native-course\berealclone
+Using src/app as the root directory for Expo Router.
+Starting Metro Bundler
+Error: listen EADDRINUSE: address already in use :::8081
+Error: listen EADDRINUSE: address already in use :::8081
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at C:\Projects\Tareq_Hassan\New folder\react-native-course\berealclone\node_modules\@expo\cli\src\start\server\metro\runServer-fork.ts:125:16
+    at new Promise (<anonymous>)
+    at runServer (C:\Projects\Tareq_Hassan\New folder\react-native-course\berealclone\node_modules\@expo\cli\src\start\server\metro\runServer-fork.ts:120:10)
+    at instantiateMetroAsync (C:\Projects\Tareq_Hassan\New folder\react-native-course\berealclone\node_modules\@expo\cli\src\start\server\metro\instantiateMetro.ts:246:29)
+    at MetroBundlerDevServer.startImplementationAsync (C:\Projects\Tareq_Hassan\New folder\react-native-course\berealclone\node_modules\@expo\cli\src\start\server\metro\MetroBundlerDevServer.ts:628:58)
+    at MetroBundlerDevServer.startAsync (C:\Projects\Tareq_Hassan\New folder\react-native-course\berealclone\node_modules\@expo\cli\src\start\server\BundlerDevServer.ts:159:18)
+    at DevServerManager.startAsync (C:\Projects\Tareq_Hassan\New folder\react-native-course\berealclone\node_modules\@expo\cli\src\start\server\DevServerManager.ts:190:7)

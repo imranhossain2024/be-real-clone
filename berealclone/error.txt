@@ -1,0 +1,13 @@
+Starting project at C:\Projects\Tareq_Hassan\New folder\react-native-course\berealclone
+TypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension ".ts" for C:\Projects\Tareq_Hassan\New folder\react-native-course\berealclone\node_modules\expo-modules-core\src\index.ts
+TypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension ".ts" for C:\Projects\Tareq_Hassan\New folder\react-native-course\berealclone\node_modules\expo-modules-core\src\index.ts
+    at Object.getFileProtocolModuleFormat [as file:] (node:internal/modules/esm/get_format:189:9)
+    at defaultGetFormat (node:internal/modules/esm/get_format:232:36)
+    at defaultLoadSync (node:internal/modules/esm/load:202:14)
+    at ModuleLoader.getModuleJobForRequire (node:internal/modules/esm/loader:373:24)
+    at new ModuleJobSync (node:internal/modules/esm/module_job:333:34)
+    at ModuleLoader.importSyncForRequire (node:internal/modules/esm/loader:320:11)
+    at loadESMFromCJS (node:internal/modules/cjs/loader:1371:24)
+    at Module._compile (node:internal/modules/cjs/loader:1511:5)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
